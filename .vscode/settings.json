@@ -1,4 +1,9 @@
 {
+  "editor.fontFamily": "'Iosevka Term', 'Courier New', monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 18,
+  "editor.lineHeight": 1.6,
+  "editor.fontWeight": "400",
   "workbench.colorCustomizations": {
     "activityBar.background": "#0d1117",
     "activityBar.foreground": "#0db7ed",
@@ -96,7 +101,7 @@
     "editor.findMatchBackground": "#0db7ed40",
     "editor.findMatchHighlightBackground": "#0db7ed20",
     "editorBracketMatch.background": "#0db7ed30",
-    "editorBracketMatch.border": "#0db7ed"
+    "editorBracketMatch.border": "#0db7ed",
   },
   "editor.tokenColorCustomizations": {
     "textMateRules": [
@@ -203,5 +208,6 @@
         }
       }
     ]
-  }
+  },
+  "remote.autoForwardPortsFallback": 0
 }
